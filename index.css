@@ -1,0 +1,140 @@
+nav{
+    background-color: black;
+    align-items:center;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-logo{
+    color:white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+}
+nav ul li a:hover{
+    color:yellow;
+}
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    background-color: lightgray;
+}
+.hero h1{
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+.hero button{
+    padding: 12px 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.about{
+    padding: 60px 20px;
+    text-align: center;
+}
+.about img{
+    border-radius: 50%;
+}
+.skills{
+    padding: 60px 20px;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+}
+.skills-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.skill-card{
+    width: 200px;
+    padding: 20px;
+    border: solid black 1px;
+}
+.gallery{
+    padding: 60px 20px;
+    text-align: center;
+}
+.gallery-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.gallery-container img {
+    width: 180px;
+    height: 180px;
+     object-fit: cover;
+     border-radius: 10px;
+}
+.gallery-container img:hover {
+    transform: scale(1.25);
+}
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+.contact form {
+    max-width: 500px;
+    margin: 30px auto;
+}
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+.contact input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+.contact label {
+    display: block;
+    margin-bottom: 5px;
+    text-align: left;
+}
+.contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+.contact button {
+    padding: 12px 25px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.contact button:hover {
+    background-color: gray;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.social-links a {
+    color: white;
+    text-decoration: none;
+}
+.social-links a:hover {
+    color: yellow;
+}
+section h1{
+    align-items: center;
+}
